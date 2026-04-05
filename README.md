@@ -4,7 +4,7 @@
 
 **Day 05 / 30 - April Vibe Coding Challenge**
 
-## Try the live demo - [Demo](https://aspectfit.vercel.app)
+## Try the live demo - [Demo](https://aspect-fit.vercel.app/)
 
 **AspectFit** is a premium, lightning-fast utility designed to solve a universal problem: social media platforms forcefully cropping your photos. 
 
